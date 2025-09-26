@@ -1,0 +1,16 @@
+table,th,tr, td{padding-inline: 60px ;}
+
+.yoru {
+  border: 10px ridge rgb(12, 8, 248);
+  background-color: rgb(255, 251, 0);
+  display: flex;
+  width: 500px;
+  
+}
+
+.yoru img {
+  width: 25%;
+  padding-inline: 180px;
+  
+}
+
